@@ -1,0 +1,627 @@
+/* General Reset */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background: url("https://preview.colorlib.com/theme/dentist/img/banner-bg.jpg")
+    no-repeat center center/cover;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.hero-section .btn {
+  transition: 0.3s ease-in;
+}
+
+.hero-section .btn:hover {
+  background: none;
+  border: 1px solid white;
+}
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(4, 9, 30, 0.6);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Opening Hours */
+.opening-hours {
+  margin-top: -100px;
+  margin-bottom: 50px;
+}
+
+.opening-hours .card {
+  max-width: 600px;
+  border-radius: 12px;
+}
+
+.opening-hours ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.opening-hours ul li:last-child {
+  border-bottom: none;
+}
+
+/* Topbar */
+.topbar {
+  background: #fff;
+  font-size: 14px;
+  padding: 8px 0;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+}
+
+.topbar i {
+  color: #3bb54a;
+  margin-right: 6px;
+}
+
+/* Navbar */
+.main-navbar {
+  background: #3bb54a;
+  position: fixed;
+  top: 40px; /* topbar ki height jitni (8px padding + 24px approx) */
+  left: 0;
+  width: 100%;
+  z-index: 1020;
+}
+
+body {
+  padding-top: 110px; /* topbar + navbar ki height ke barabar space */
+}
+
+.main-navbar .navbar-brand {
+  font-weight: 600;
+  color: #000;
+  font-size: 18px;
+}
+
+.main-navbar .logo {
+  width: 28px;
+  height: auto;
+}
+
+.main-navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  padding: 12px 18px;
+  transition: 0.3s;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.main-navbar .nav-link.active,
+.main-navbar .nav-link:hover {
+  background: #2e8e3a;
+  border-radius: 3px;
+}
+
+/* Social Icons */
+.social-icons a {
+  color: #fff;
+  margin-left: 12px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #222;
+}
+.offer-section {
+  padding: 60px 0;
+  text-align: center;
+}
+.offer-section h2 {
+  font-weight: bold;
+}
+.offer-box img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+.offer-box h5 {
+  font-weight: 700;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.5s ease-in;
+}
+
+.offer-box h5:hover {
+  color: #3bb54a;
+}
+.offer-box p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.about {
+  display: flex;
+}
+
+.about .right-side {
+  background-color: #04091e;
+  width: 100%;
+  color: #fff;
+  padding-left: 80px;
+  padding: 30px;
+}
+
+.icon-contnt {
+  display: flex;
+  gap: 230px;
+}
+
+.about p {
+  color: rgb(176, 176, 176);
+}
+
+.testimonial {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.testimonial p {
+  color: rgb(188, 186, 186);
+}
+
+.testimonial-cards {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.testimonial-cards .card1-testimonial {
+  border: 1px solid rgb(188, 186, 186);
+  padding: 50px;
+  border-radius: 10px;
+}
+
+.card1-testimonial h4 {
+  cursor: pointer;
+  transition: 0.8s ease-in;
+}
+
+.card1-testimonial h4:hover {
+  color: #3bb54a;
+}
+
+.consultants {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.consult-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap; /* mobile ke liye responsive */
+}
+
+.card-consult {
+  position: relative;
+  width: 250px;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.card1-consult {
+  position: relative;
+}
+
+.card1-consult img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+
+/* Overlay */
+.card1-consult::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #cdff68, #80e726);
+  opacity: 0;
+  transition: 0.5s;
+  border-radius: 10px;
+}
+
+/* Text center */
+.card-consult-contnt {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.card-consult-contnt h5 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card-consult-contnt p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+/* Hover */
+.card-consult:hover .card1-consult::after {
+  opacity: 0.7;
+}
+
+.card-consult:hover .card-consult-contnt {
+  opacity: 1;
+}
+
+.features {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.features h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.features p {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.features-row {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap; /* responsive */
+}
+
+.features-col {
+  flex: 1;
+  min-width: 300px;
+}
+
+.feature-box {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.feature-box i {
+  font-size: 28px;
+  color: #27ae60; /* green */
+  margin-right: 15px;
+  margin-top: 5px;
+}
+
+.feature-box h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.feature-box p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+.appointment {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.appointment-container {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.appointment-img {
+  flex: 1;
+}
+
+.appointment-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.appointment-form {
+  flex: 1;
+  background: #0b163f;
+  color: #fff;
+  padding: 60px;
+}
+
+.appointment-form h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.appointment-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.appointment-form input,
+.appointment-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #2a3a6e;
+  background: transparent;
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.appointment-form input:focus,
+.appointment-form textarea:focus {
+  border-color: #27ae60;
+  box-shadow: 0px 3px 10px rgba(39, 174, 96, 0.5);
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+.appointment-form button {
+  background: #27ae60;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  text-transform: uppercase;
+}
+
+.appointment-form button:hover {
+  background: #219150;
+}
+
+.blog-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.blog-section h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.blog-section p {
+  color: #666;
+  margin: 10px 0 40px;
+}
+
+.blog-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.blog-card {
+  text-align: left;
+  overflow: hidden;
+}
+
+.blog-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+  transition: transform 0.4s ease;
+}
+
+.blog-card .date {
+  background: #000;
+  color: #fff;
+  display: inline-block;
+  padding: 4px 12px;
+  margin: 10px 0;
+  font-size: 13px;
+  border-radius: 2px;
+}
+
+.blog-card h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px 0;
+  transition: color 0.4s ease;
+}
+
+.blog-card p {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.blog-meta {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.blog-meta i {
+  margin-right: 5px;
+}
+
+.blog-card:hover img {
+  transform: scale(1.05);
+}
+
+.blog-card:hover h3 {
+  color: #3bb54a;
+}
+
+footer {
+  background: #0a0f2c; 
+  color: #fff;
+  width: 100%;
+  margin-top: 100px;
+}
+
+/* Top Footer Section */
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  padding: 60px 80px;
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin: 10px 0;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer-column ul li:hover {
+  color: #00ff88;
+}
+
+.footer-column p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.footer-column .phone {
+  color: #72e747; 
+  font-weight: bold;
+  margin: 10px 0;
+  display: block;
+}
+
+/* Newsletter */
+.newsletter {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  font-size: 14px;
+}
+
+.newsletter button {
+  background: #38d84a;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 25px;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter button:hover {
+  background: #2cbc3a;
+}
+
+/* Bottom Footer Section */
+.footer-bottom {
+  border-top: 1px solid #222;
+  padding: 20px 80px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.footer-bottom a {
+  color: #72e747;
+  text-decoration: none;
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social a {
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #72e747;
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    padding: 40px 20px;
+  }
+  .footer-bottom {
+    padding: 20px;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
